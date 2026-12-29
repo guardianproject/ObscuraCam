@@ -110,7 +110,7 @@ public class ShellUtils {
 		Process procPs = null;
 		
 		String baseName = new File(command).getName();
-		//fix contributed my mikos on 2010.12.10
+		//fix contributed by mikos on 2010.12.10
 		procPs = r.exec(new String[] {SHELL_CMD_PIDOF, baseName});
         //procPs = r.exec(SHELL_CMD_PIDOF);
             

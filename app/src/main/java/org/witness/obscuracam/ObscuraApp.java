@@ -167,7 +167,7 @@ public class ObscuraApp extends AppCompatActivity implements OnClickListener {
 	            startActivityForResult(intent, CAMERA_RESULT);
 	        }   else {
 	            new AlertDialog.Builder(ObscuraApp.this)
-	            .setMessage("External Storeage (SD Card) is required.\n\nCurrent state: " + storageState)
+	            .setMessage("External Storage (SD Card) is required.\n\nCurrent state: " + storageState)
 	            .setCancelable(true).create().show();
 	        }
 	        

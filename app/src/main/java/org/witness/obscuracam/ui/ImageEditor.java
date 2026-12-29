@@ -189,7 +189,7 @@ public class ImageEditor extends AppCompatActivity implements OnTouchListener, O
 	// Original Image Uri
 	Uri originalImageUri;
 
-	// sample sized used to downsize from native photo
+	// sample size used to downsize from native photo
 	int inSampleSize;
 
 	// Saved Image Uri
@@ -597,7 +597,7 @@ public class ImageEditor extends AppCompatActivity implements OnTouchListener, O
 		//PointF midpoint = new PointF((float)imageBitmap.getWidth()/2f, (float)imageBitmap.getHeight()/2f);
 		matrix.postScale(matrixScale, matrixScale);
 
-		// This doesn't completely center the image but it get's closer
+		// This doesn't completely center the image but it gets closer
 		//int fudge = 42;
 		matrix.postTranslate((float) ((float) currentDisplay.getWidth() - (float) imageBitmap.getWidth() * (float) matrixScale) / 2f, (float) ((float) currentDisplay.getHeight() - (float) imageBitmap.getHeight() * matrixScale) / 2f);
 
@@ -938,7 +938,7 @@ public class ImageEditor extends AppCompatActivity implements OnTouchListener, O
 
 					} else if (mode == ZOOM) {
 
-						// Save the current matrix so that if zoom goes to big, we can revert
+						// Save the current matrix so that if zoom goes too big, we can revert
 						savedMatrix.set(matrix);
 
 						if (event.getPointerCount() > 1) {
@@ -1025,7 +1025,7 @@ public class ImageEditor extends AppCompatActivity implements OnTouchListener, O
 	 * Move the image onto the screen if it has been moved off
 	 */
 	public void putOnScreen() {
-		// Get Rectangle of Tranformed Image
+		// Get Rectangle of Transformed Image
 		RectF theRect = getScaleOfImage();
 
 		debug(ObscuraApp.TAG, theRect.width() + " " + theRect.height());
@@ -1094,7 +1094,7 @@ public class ImageEditor extends AppCompatActivity implements OnTouchListener, O
 	}
 
 	/*
-	 * Returns the Rectangle of Tranformed Image
+	 * Returns the Rectangle of Transformed Image
 	 */
 	public RectF getScaleOfImage() {
 		RectF theRect = new RectF(0, 0, imageBitmap.getWidth(), imageBitmap.getHeight());

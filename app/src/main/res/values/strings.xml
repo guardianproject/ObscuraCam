@@ -3,7 +3,7 @@
     <string name="hello">Hello World</string>
     <string name="app_name">ObscuraCam</string>
     <string name="app_name_label">ObscuraCam</string>
-    <string name="app_description">Obscuracam is a photo and video app for Android that keeps certain information private. Ever capture someone in a photo or video, then realize they may not want to be in it? Not comfortable posting a friend, family member or child’s face on the internet? Worried about the geolocation data in the picture giving away private hideaway? Tired of Facebook, Google and other sites “auto detecting” faces in your photos? Then this is for you, giving you the power to better protect the identity of those captures in your photos, before you post them online. Take a picture or load a photo or video from the Gallery, and ObscuraCam will automatically detect faces that you can pixelate, redact (blackout) or protect with funny nose and glasses. You can also invert pixelate, so that only the person you select is visible, and no one in the background can be recognized. This app will also remove all identifying data stored in photos including GPS location data and phone make and model. You can save the protected photo back to the Gallery, or share it directly to Facebook, Twitter or any other “Share” enabled app.</string>
+    <string name="app_description">Obscuracam is a photo and video app for Android that keeps certain information private. Ever capture someone in a photo or video, then realize they may not want to be in it? Not comfortable posting a friend, family member or child’s face on the internet? Worried about the geolocation data in the picture giving away private hideaway? Tired of Facebook, Google and other sites “auto detecting” faces in your photos? Then this is for you, giving you the power to better protect the identity of those captured in your photos, before you post them online. Take a picture or load a photo or video from the Gallery, and ObscuraCam will automatically detect faces that you can pixelate, redact (blackout) or protect with funny nose and glasses. You can also invert pixelate, so that only the person you select is visible, and no one in the background can be recognized. This app will also remove all identifying data stored in photos including GPS location data and phone make and model. You can save the protected photo back to the Gallery, or share it directly to Facebook, Twitter or any other “Share” enabled app.</string>
     <string name="image_preview">ObscuraCam Image Preview</string>
     <string name="SplashTextViewString">ObscuraCam</string>
     <string name="CreditsTextViewString">Powered by the Guardian Project and Witness</string>
@@ -28,7 +28,7 @@
     <string name="idtaggerh1">Identify</string>
     <string name="idtaggerh12">Consentify</string>
     <string name="idtaggerp">Type a name (or any identifier), or choose from people you\'ve already tagged.</string>
-    <string name="idtaggerp2">Check this box if you have your subject\s verbal consent to record his/her image.</string>
+    <string name="idtaggerp2">Check this box if you have your subject\'s verbal consent to record his/her image.</string>
     <string name="idtaggersubmit">Submit</string>
     <string name="encrypttaggerh1">Encrypt This Tag</string>
     <string name="encrypttaggerp">You can encrypt the selected region to a specific set of public keys, so that only the key holders will be able to view the original image region.</string>
@@ -88,9 +88,9 @@
     <string name="pref_out_acodec_title">Output Audio Codec</string>
     <string name="pref_out_acodec_summary">audio codec (copy, aac, mp3, etc)</string>
     <string name="pref_out_vwidth_title">Custom Video Width (px)</string>
-    <string name="pref_out_vwidth_summary">custom video width for outputed video</string>
+    <string name="pref_out_vwidth_summary">custom video width for output video</string>
     <string name="pref_out_vheight_title">Custom Video Height (px)</string>
-    <string name="pref_out_vheight_summary">custom video height for outputed video</string>
+    <string name="pref_out_vheight_summary">custom video height for output video</string>
     <string name="title_albums">Albums</string>
     <string name="action_pick_external">Pick from external app</string>
     <string name="action_pick_external_album_name">Other</string>
