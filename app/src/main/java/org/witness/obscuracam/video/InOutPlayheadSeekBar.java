@@ -1,6 +1,6 @@
 /*
  * Thanks to: http://www.quicknews4you.com/2011/05/08/android-seek-bar-with-two-thumb/
- * for the sample code, much of which as been incorporated
+ * for the sample code, much of which has been incorporated
  */
 
 package org.witness.obscuracam.video;

@@ -9,7 +9,7 @@ public class ObscureRegion  {
 	/*
 	 * Thinking about whether or not a region should contain multiple start/end times
 	 * realizing that doing this would make editing a real pita
-	 * Of course, it would make displaying be a 1000x better though.
+	 * Of course, it would make displaying be 1000x better though.
 	class PositionTime {
 
 		int sx = 0; 
